@@ -27,6 +27,12 @@ File Type - File Format
 
 (*=*) Unknown if triggering combat will enable player to loot more once enemy is defeated (if combat is hard enough, they should be rewarded for winning) if they must leave the zone because its too damaged to loot, must leave area or risk facing another horde, leave the Sector, or nothing
 
+## Combat Screen (UI and interactions)
+
+* **Freeze inventory** Player will not be able to swap inventory or characters as soon as combat is engaged, forcing the prep for entering each Sector a possible prep for entering immediate combat. Characters will most likely be able to hold two items, be it guns, melee, dual wielding guns, or tool.
+* **special abilities** each character might have the opportunity to have a special ability to either activate and have a timer for (Such as repairing a wall), or a cool down timer (Head shot sniper skill). Characters must be manually selected and told to execute a special ability with a small UI grid
+* **combat locations** there will be combat locations that can be occupied by a single character and each character must be moved to this location and will fulfill that locations default task, most likely shooting at what it can see. (*=*) unknown how to make these locations obvious to their bonuses and subtractions, color coded? stats listed next to each location? this is important because the value of placing people in the right spots for the right reasons should sway how well you perform and be a major component in strategy. While of course still leaving room for customization and a feeling that you choose a strategy for each area, not feel forced into always putting the same characters in the same spots for maximum effectiveness
+
 ## General Notes
 
 * Defend-able positions
@@ -39,21 +45,28 @@ File Type - File Format
            - **advanced mechanical play positions**: _Backup position_, behind fighting character for defense and more bonuses like faster reload time or structural support. _Mounted gun_, an area specific weapon or bonus weapon to be thrown down. _Melee_, out in the field, uncontrolled and running around.
     - each attack comes from one side of the screen, converging on the defensible position 
 
-* world view: goal is to exit the city limits
-    - tile overview lets positions and progress be selected
+* world view: goal is to exit the city limits before (*=*) something happens...
+    - map lets movement be selected
     - each sector type will have a different chance of loot and enemies, ranging from unique loot locals such as an army depot, hospital or grocery store, and enemy spawns; none, heavy swarms, specials, bandits.
     - each defendible position represented as a tile on a world overview, with stats
     - every sector will have a chance of having loot or enemies or both
 
 * Characters
-    - While not having complete control over firing solutions for each character, the player controls and positions the character in one of the defendable walls
-    - each character might come with a special skill as well as a special ability
+    - While not defaulting to  control over firing solutions for each character, the player controls and positions the character in one of the defensible positions, with an alternate option to have character focus fire on a specific target in its range, else default is closest enemy
+    
+(UNDER REVIEW) unknown if characters will start off with skills default, or gain them as they level, highly depends on how characters might be gained or subtracted from the group. If there is a high turn over of characters, this lends itself towards default skills, as player can pick and choose what skill sets he wants in his group.
+
+
+- each character might come with a special skill as well as a special ability
         * special skill would be something passive or activatable, like the ability to repair (or if all            characters repair, repair faster), reload quickly, apply meds
         * special ability would be something much more direct, an activated skill that is directed by the player: sniper shot, grenade throw, backup shotgun blast, placement of wall or barbed wire, beserk
     - Pool
         * The pool of characters that you can pull from depends on who you start out with and who you rescue along the way
         * There is only a certain number of characters you can have in your party at any given time, also there is only a maximum number of people you can deploy to defend your base (my guess here would be a maximum deployed of 6, minimum of 2, party of 12
-        * the pool is limited by giving the characters fatigue, meaning you can only play someone so many times before they start to degrade in skill and health
+        (UNDER REVIEW FOR DELETION) fatigue most likely an over complication of game mechanics
+_{_
+        _* the pool is limited by giving the characters fatigue, meaning you can only play someone so many times before they start to degrade in skill and health_
+_}_
 
 * Classes, each character will potentially have their own class, which will only represent their set of special skills and abilities. (possible classes)
     - Soldier
@@ -74,9 +87,9 @@ File Type - File Format
     - secondary weapons- hand guns, melee items
     - Item(s)- explosives, medpacks, one time use things
 
-* Balance and difficulty- Each tile further away from the starting point should have a larger difficulty, forcing the player to improve his gear and party before continuing straight for the outer edges of the city. Rather than having the player power level and collect as much as he wants, there must be a limit or timer set on his progression, too slow to go towards the end game and consequences will happen.
-    - For each tile there must also be a range in difficulty. 
-        * There should be big risk big reward tiles, where an  already well stocked and healed player can gamble for something good. 
+* Balance and difficulty- Each Sector further away from the starting point should have a larger difficulty, forcing the player to improve his gear and party before continuing straight for the outer edges of the city. Rather than having the player power level and collect as much as he wants, _there must be a limit or timer set on his progression, too slow to go towards the end game and consequences will happen (*=*)_.
+    - For each sector there must also be a range in difficulty, maybe even a level range to show what a player should or should not go for. Since the difficulty will be increasing the further the player goes from the start, the difficulty should be increasing at least at a linear rate, thus giving the player an ability to judge if something is difficult or not is useful as the range of difficulty will vary so much. Though... if the intent of the game is to be played over and over, (such as FTL) then it would be best to leave the player guessing and learning which sectors are the more difficult ones, through trial and error and death.
+        * There should be big risk big reward sector, where an  already well stocked and healed player can gamble for something good. 
         * Generic tile, where supplies and progress can be made. So the player doesn’t have to risk when they are hurt, but at the same time not give up the search for more supplies
 a health or safe tile. Much more rare but something a player can use for a respite, once.
         * Unknown tile, many things could happen, chance of bandits, chance of health, chance of items
