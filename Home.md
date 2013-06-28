@@ -1,4 +1,4 @@
-## TLB - The Left Behind
+![TLB](http://i.imgur.com/ADZMKe8.png)
 
 This is the home wiki page. Add links to any addition pages we create here.
 
