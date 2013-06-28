@@ -11,4 +11,4 @@ Most stuff can be done by highlighting your text and clicking the appropriate bu
 
 [Markdown Reference](http://stackoverflow.com/editing-help)
 
-**One Note:** You will need to hit <Enter> twice to start a new paragraph as it will still wrap lines that are only on the next line down.
+**One Note:** You will need to hit <Enter> twice to start a new paragraph as it will still wrap lines that are only on the next line down. Or you apparently can just end the line with 2 spaces.
