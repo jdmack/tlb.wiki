@@ -3,7 +3,7 @@
 This is the home wiki page. Add links to any addition pages we create here.
 
 ### General
-[Spec / Brainstorming](Spec-Brainstorming)
+[Spec / Brainstorming](wiki/Spec-Brainstorming)
 
 ### Format
 The style used by the wiki is called **markdown**.  
