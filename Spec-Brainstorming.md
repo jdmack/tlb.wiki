@@ -1,7 +1,7 @@
 # Spec / Brainstorming
 
+## Phase 1
 
-## ### Phase 1
 ### Overview of Features
 * Simple Square Room with single attack avenue
 * Grid Movement System
@@ -58,22 +58,21 @@ File Type - File Format
         * Ability: Sniper volley (Select 3 targets, instant damage)
     - beserker (Possiblity later addition) works unlike all other classes, can be placed or moved in an area other than inside the building (but inside too) and will engage in hand to hand combat with anything that gets within his attack radius
 
-Equipment, each class will start off with default equipment, but can be upgraded or swapped around at the world view screen before going into battle. Cooldown items for the player can be collected, such as fences, grenades and other actions not directly tied to individual characters.
-Character has slots for Head, Body, Main weapon, secondary weapon
-Armor- Thick clothes, helmets, body armor
-Main weapons- Automatic rifles, sniper rifles, shotguns, sub machine guns, very large melee
-secondary weapons- hand guns, melee items
-Item(s)- explosives, medpacks, one time use things
-Balance and difficulty- Each tile further away from the starting point should have a larger difficulty, forcing the player to improve his gear and party before continuing straight for the outer edges of the city. Rather than having the player power level and collect as much as he wants, there must be a limit or timer set on his progression, too slow to go towards the end game and consequences will happen.
-For each tile there must also be a range in difficulty. 
-There should be big risk big reward tiles, where an  already well stocked and healed player can gamble for something good. 
-Generic tile, where supplies and progress can be made. So the player doesn’t have to risk when they are hurt, but at the same time not give up the search for more supplies
+* Equipment, each class will start off with default equipment, but can be upgraded or swapped around at the world view screen before going into battle. Cooldown items for the player can be collected, such as fences, grenades and other actions not directly tied to individual characters.
+    - Character has slots for Head, Body, Main weapon, secondary weapon
+    - Armor- Thick clothes, helmets, body armor
+    - Main weapons- Automatic rifles, sniper rifles, shotguns, sub machine guns, very large melee
+    - secondary weapons- hand guns, melee items
+    - Item(s)- explosives, medpacks, one time use things
+
+* Balance and difficulty- Each tile further away from the starting point should have a larger difficulty, forcing the player to improve his gear and party before continuing straight for the outer edges of the city. Rather than having the player power level and collect as much as he wants, there must be a limit or timer set on his progression, too slow to go towards the end game and consequences will happen.
+    - For each tile there must also be a range in difficulty. 
+        * There should be big risk big reward tiles, where an  already well stocked and healed player can gamble for something good. 
+        * Generic tile, where supplies and progress can be made. So the player doesn’t have to risk when they are hurt, but at the same time not give up the search for more supplies
 a health or safe tile. Much more rare but something a player can use for a respite, once.
-Unknown tile, many things could happen, chance of bandits, chance of health, chance of items
+        * Unknown tile, many things could happen, chance of bandits, chance of health, chance of items
 
-
-
-SHIT I JUST CAME UP WITH
+## SHIT I JUST CAME UP WITH
 
 Oooh, for the big end battle, we can have the group get to the edge of the city and the largest horde they have yet to see is sitting right outside and they have to buckle in and fight, setting off an siren from a defensible position to attract all the zombies to them so they can have a clear path to get out of the city, cause if they don't, they will be swarmed from all sides in the open fields
 
