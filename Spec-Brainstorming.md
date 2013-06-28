@@ -23,18 +23,23 @@ File Type - File Format
 * Sector, each zone consists of multiple sectors, each sector has its own independent chances of spawning loot when entered or starting combat or any other event created by movement into the area. You move from one sector to another and can only move to an adjacent or connected sector. (Example; Store, House, Field, wing of a mansion)
 * Tile, unit of measurement of area in a sector. Tiles are uniform in size and shape and give building block estimates of each sector and the logical area that each sector should consist of on the map.
 
+* Combat zone, it exists independent of all other areas, its theme and structure will be consistent with the zone that the player triggers the enemy, either by random chance or clearing the area. 
+
+(*=*) Unknown if triggering combat will enable player to loot more once enemy is defeated (if combat is hard enough, they should be rewarded for winning) if they must leave the zone because its too damaged to loot, must leave area or risk facing another horde, leave the Sector, or nothing
+
 ## General Notes
 
 * Defend-able positions
     - Top down point of view
     - one to four sides to defend
-    - Each structure has its own natural defenses, walls, doors and windows will have to be broken by the zombies to allow them inside to do damage to the characters. Thusly, these defenses can be repaired or more can be put into place by characters with the correct set of skills 
+    - Each combat zone has its own natural defenses, walls, doors and windows will have to be broken by the zombies to allow them inside to do damage to the characters. Thusly, these defenses can be repaired or more can be put into place by characters with the correct set of skills 
     - each attack comes from one side of the screen, converging on the defensible position 
 
 * world view: goal is to exit the city limits
     - tile overview lets positions and progress be selected
-    - each tile type will have a different chance of loot and enemies, ranging from unique loot locals such as an army depot, hospital or grocery store, and enemy spawns; none, heavy swarms, specials, bandits.
-    - each defendable position represented as a tile on a world oveview, with stats
+    - each sector type will have a different chance of loot and enemies, ranging from unique loot locals such as an army depot, hospital or grocery store, and enemy spawns; none, heavy swarms, specials, bandits.
+    - each defendible position represented as a tile on a world overview, with stats
+    - every sector will have a chance of having loot or enemies or both
 
 * Characters
     - While not having complete control over firing solutions for each character, the player controls and positions the character in one of the defendable walls
