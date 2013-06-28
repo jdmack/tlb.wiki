@@ -19,11 +19,11 @@ File Type - File Format
 * Sounds - WAV
 
 ### Map setup
-* Zones, classification of a large area. Consisting of a theme and grouping, each zone will have its own uniquely themed combat location, if player enters combat on any of the sectors inside this zone, they will be put into the same combat local (Example; Mall, Neighborhood, Stadium, Freeway, Shopping center)
-* Sector, each zone consists of multiple sectors, each sector has its own independent chances of spawning loot when entered or starting combat or any other event created by movement into the area. You move from one sector to another and can only move to an adjacent or connected sector. (Example; Store, House, Field, wing of a mansion)
-* Tile, unit of measurement of area in a sector. Tiles are uniform in size and shape and give building block estimates of each sector and the logical area that each sector should consist of on the map.
+* **Zones**, classification of a large area. Consisting of a theme and grouping, each zone will have its own uniquely themed combat location, if player enters combat on any of the sectors inside this zone, they will be put into the same combat local (Example; Mall, Neighborhood, Stadium, Freeway, Shopping center)
+* **Sector**, each zone consists of multiple sectors, each sector has its own independent chances of spawning loot when entered or starting combat or any other event created by movement into the area. You move from one sector to another and can only move to an adjacent or connected sector. (Example; Store, House, Field, wing of a mansion)
+* **Tile**, unit of measurement of area in a sector. Tiles are uniform in size and shape and give building block estimates of each sector and the logical area that each sector should consist of on the map.
 
-* Combat zone, it exists independent of all other areas, its theme and structure will be consistent with the zone that the player triggers the enemy, either by random chance or clearing the area. 
+* **Combat zone**, it exists independent of all other areas, its theme and structure will be consistent with the zone that the player triggers the enemy, either by random chance or clearing the area. 
 
 (*=*) Unknown if triggering combat will enable player to loot more once enemy is defeated (if combat is hard enough, they should be rewarded for winning) if they must leave the zone because its too damaged to loot, must leave area or risk facing another horde, leave the Sector, or nothing
 
@@ -32,7 +32,11 @@ File Type - File Format
 * Defend-able positions
     - Top down point of view
     - one to four sides to defend
-    - Each combat zone has its own natural defenses, walls, doors and windows will have to be broken by the zombies to allow them inside to do damage to the characters. Thusly, these defenses can be repaired or more can be put into place by characters with the correct set of skills 
+    - Each combat zone has its own natural defenses, walls, doors and windows will have to be broken by the zombies to allow them inside to do damage to the characters. Thusly, these defenses can be repaired or more can be put into place by characters with the correct set of skills
+    - there are static positions to defend, every character having to stand in one of these spots to do certain actions and obtain certain bonuses along with negative effects
+           - **positions**; Doorway (closed or open), window, vantage point (high window, ontop a stack of cars), over small impassible wall (car, short wall, overturned bookcase), single barrier (barrel, desk, tombstone)
+           - **staging area**, a non combat position that a character can move to to then move into another combat position, or move to to help fight off a zombie in another position
+           - **advanced mechanical play positions**: _Backup position_, behind fighting character for defense and more bonuses like faster reload time or structural support. _Mounted gun_, an area specific weapon or bonus weapon to be thrown down. _Melee_, out in the field, uncontrolled and running around.
     - each attack comes from one side of the screen, converging on the defensible position 
 
 * world view: goal is to exit the city limits
