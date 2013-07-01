@@ -2,7 +2,7 @@ _Down from here till the line of === is brainstorming ideas for concept design_
 
 -the map should be very large, once you start going one direction you cannot go in opposite direction and live (This gives the player the ability for extreme freedom of movement while still being herded towards the end game)
 
--high character turn over. You will loose characters
+-high character turn over. You will loose characters, you will find characters and choose if you want them in your party or leave them to die. Leveling of characters will help, but the skills you get from leveling will only effect a small set of activities and a new base level character will be at least as good as doing an off-skill task as a higher leveled one.
 
 ==============================================================================================
 
