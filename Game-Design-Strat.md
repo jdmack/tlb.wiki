@@ -1,4 +1,12 @@
-_From here on down its just mumbling:_
+_Down from here till the line of === is brainstorming ideas for concept design_
+
+-the map should be very large, once you start going one direction you cannot go in opposite direction and live (This gives the player the ability for extreme freedom of movement while still being herded towards the end game)
+
+-high character turn over. You will loose characters
+
+==============================================================================================
+
+_and from here on down its just mumbling:_
 
 So many things to try and fulfill in the creation of a game. Flushing out some thoughts on what makes a game... playable.
 
@@ -20,4 +28,6 @@ Patterns/strategy or precision/timing are two things that take true learned skil
 
 FTL is not a game you can win the first time you play it, in fact, you can loose even if you've played it many times before, so how to they balance their game to still be fun? With randomization of events, you can play so many times and never have the same playthrough. It can hurt and help, giving you many good items or very few shitty ones. But where it uses a large portion of its game play on randomness, it also relys on another strategy that most games are going to now, a leveling system.
 
-A leveling system replaces the old system of time played means more skill means more progression. With the leveling system, its time played means higher powered characters means more progression. It makes the whole equation much more stable than that of one that highly relys on a players skill and skill progression.
+A leveling system replaces the old system of time played means more skill means more progression. With the leveling system, its time played means higher powered characters means more progression. It makes the whole equation much more stable than that of one that highly relys on a players skill and skill progression. But too stable can dull a game, you must have more zest and excitement, otherwise you get power leveling and boredom.
+
+FTL has a leveling system, but it allows customization to your skills rather than making it so "More is better", there are no skills that just increase damage, nothing that allows you to min/max to an extreme.
