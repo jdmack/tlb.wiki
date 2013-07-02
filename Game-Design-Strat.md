@@ -1,4 +1,9 @@
-_Down from here till the line of === is brainstorming ideas for concept design_
+notes: 
+* Remember to balance things so an assault heavy team isn't more effective than a more balanced and diverse one. How though? 
+* We might have to make the start of the game quite difficult, give the player very little option other than to fight tooth and nail for the first few combats. 
+* Will have to figure out weighted balance equations for generalized equivalency.
+
+_Down from here is brainstorming ideas for concept design_
 
 -the map should be very large, once you start going one direction you cannot go in opposite direction and live (This gives the player the ability for extreme freedom of movement while still being herded towards the end game)
 
