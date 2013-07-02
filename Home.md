@@ -5,6 +5,16 @@ This is the home wiki page. Add links to any addition pages we create here.
 ### General
 [Spec / Brainstorming](wiki/Spec-Brainstorming)
 
+[More general gibberish] (wiki/Game-Design-Strat)
+
+### Specifics
+
+[Concept and feel] (wiki/Concept-and-feel)
+
+[UI and General Mechanics] (wiki/UI-and-Mechanics)
+
+[Balance and evolving equations] (wiki/balance-equations)
+
 ### Format
 The style used by the wiki is called **markdown**.  
 Most stuff can be done by highlighting your text and clicking the appropriate button in the toolbar. Here is one reference to help with some advanced things. You can look at the page source to also see how things are done if one of us already did it.
