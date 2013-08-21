@@ -7,6 +7,8 @@ This is the home wiki page. Add links to any addition pages we create here.
 
 [More general gibberish] (wiki/Game-Design-Strat)
 
+[Graphic samples and tests] (wiki/Graphic-tests-and-storage)
+
 ### Specifics
 
 [Concept and feel] (wiki/Concept-and-feel)
