@@ -1,4 +1,4 @@
-## Dev-Version 1.0
+### Dev-Version 1.0
 Map:
 * Hex grid tiles lining up with coordinates
 * Basic four wall enclosure with collisions
