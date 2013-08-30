@@ -19,6 +19,7 @@ Entities:
         * Attack range
         * Vision range
         * Attack speed
+        * Attack accuracy
 * Basic Zombie
     * Behavior:
         * Spawns at random points outside of enclosure
@@ -34,6 +35,7 @@ Entities:
         * Attack range
         * Aggro range
         * Attack speed
+        * Attack accuracy
 
 Assets needed:
 * Sprites:
