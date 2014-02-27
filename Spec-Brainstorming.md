@@ -106,3 +106,15 @@ an upstairs window that gives much higher bonus' to shoot but restricts melee an
 like standing ontop of a car in the middle of a freeway, shooting over the hood of a car, standing in the middle of the room with melee weapon to jump in and help another character being attacked
 
 http://www.cplusplus.com/doc/tutorial/
+
+Notes 2/27/14
+
+The goal for the feel of the game will be based around stealth, firepower, preparedness and risk taking. Weapons and other improvements should come more randomly from movement and play, not from hitting up the most valuable spots again and again, those spots should show up, but at random and should never make the player feel like they are forced to take the risk to get the high valued pieces.
+
+the beginning, the player should choose one of the unlock-able starting settups, these being relatively limited but in the beginning they will give different approaches. A single character will be controlled and moved, acting stealth in low level areas (see area's bellow). As they get more than their starting item (club or small knife), generated at random (baseball bat or chain), they will be able to do more than stealth or loot/run. Actually taking on a small horde of zombies.
+Theme should show heavily through this, one of scrounging and barely getting by. Along with intro of being one of the left behind, one without extraordinary skill at all. yet.
+
+Area
+each area should be marked by intensity of zombies (40-60 or 10-20) and also what will be likely to appear as loot at that location. Each time the player enters a new area, they have to get into the main control point and loot the location, they can either do this with stealth, taking out a few zombies very quietly, a hit and run, have a dedicated person rushing to find everything, or by killing all the enemies in the area. Zombie aggro will work by chaining vision and noise (alertness). If a character comes within line of sight of a zombie, the zombie will make a noise and go for the character. If another zombie is within earshot of the first, they will chain. If a critical mass of zombies aggro, or if the chain goes off the edge of the map, the horde event will start and the player has no choice but to kill all the zombies or run. Or keep the zombies off the character looting for limited payout.
+(side note, should figure out some kind of currency, bullets, water and food. Something to be used and collected in small amounts for skill upgrades or something)
+If the player wants to act stealth in a heavy zombied area, they can send one guy in, or multiple stealth in to cover him. 
