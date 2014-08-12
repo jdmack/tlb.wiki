@@ -1,25 +1,20 @@
-### Dev-Version 1.0
-Map:
-* Hex grid tiles lining up with coordinates
-* Basic four wall enclosure with collisions
+### Prototype
+Level:
 
 Entities:
-* Generic human 
-    * Behavior:
+* Player Character (Gunman)
+    * Controls:
         * Left click to select
         * Right click on ground to move
-        * Right click on zombie to attack
-        * When idle, attack zombies within range/LOS
+        * Press Rotation key and click to set facing direction
+            * When key is pressed, a directional overlay pops up around character showing directions to face
     * Stats:
-        * Hitpoints
-        * Damage
+        * Lifepoints
         * Velocity
         * Rotational Velocity
-        * Acceleration
+        * Attack damage
         * Attack range
-        * Vision range
         * Attack speed
-        * Attack accuracy
 * Basic Zombie
     * Behavior:
         * Spawns at random points outside of enclosure
@@ -28,28 +23,32 @@ Entities:
         * When loses LOS of aggro target, will pursue to last known position and patrol around for X seconds before returning to an unaggro'ed patrol stage at the new location
     * Stats
         * Hitpoints
-        * Damage
         * Velocity
         * Rotation Velocity
-        * Acceleration
+        * Attack damage
         * Attack range
-        * Aggro range
         * Attack speed
-        * Attack accuracy
+        * Aggro range
+        * Aggro fallout range
 
 Assets needed:
 * Sprites:
     * Human
+        * Idling (6 directions)
+        * Walking (6 directions)
+        * Attacking (6 directions) - Shooting gun
+        * Death (6 directions) - dying animation
+        * Dead (6 direction)
     * Zombie
-    * Need following for 6 directions (aligned to hex grids)
-        * Walking
-        * Attacking
-        * Reaction to damage
+        * Idling (6 directions)
+        * Walking (6 directions)
+        * Attacking (6 directions) - Biting
+        * Death (6 directions) - dying animation
+        * Dead (6 direction)
 * Images:
     * Gun projectile
     * Enclosure wall
-    * Floor tile
-    * Transparent hex grid to tile and overlay on level floor
+    * Hexagonal tiles
 * Sounds:
     * Human
         * Footsteps
@@ -63,12 +62,3 @@ Assets needed:
         * Damage sound
         * Death sound
 * UI Layout/Overlay
-
-Coding Features:
-* Collision detection
-* Pathfinding
-* Human AI
-* Zombie AI
-* Movement along hex grids
-* Sprite rendering system
-* Level loading
