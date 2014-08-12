@@ -19,7 +19,7 @@ This is the home wiki page. Add links to any addition pages we create here.
 
 [Balance and evolving equations] (wiki/balance-equations)
 
-[Character Classes]
+[Character-Classes]
 
 ### Format
 The style used by the wiki is called **markdown**.  
