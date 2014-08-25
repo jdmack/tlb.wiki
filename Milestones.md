@@ -1,4 +1,4 @@
-### Prototype
+### Prototype Alpha
 Level:
 
 Entities:
