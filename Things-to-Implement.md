@@ -17,3 +17,13 @@
 
 ## User Interface
 
+## Gameplay
+
+* Game saves
+* Level transitioning
+* Mouse Animations
+  * Snap to Grid
+* Walls
+* Line of Sight
+* 
+
